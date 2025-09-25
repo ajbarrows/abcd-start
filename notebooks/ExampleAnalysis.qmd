@@ -1,5 +1,8 @@
 ---
 title: "ABCD Demo Analysis"
+proejct:
+  type: website
+  output-dir: docs
 format:
   html:
     page-layout: full
@@ -7,7 +10,7 @@ format:
 editor: source
 theme: cosmo
 execute:
-  eval: false
+  # eval: false
   warning: false
   message: false
 ---
@@ -23,6 +26,13 @@ execute:
 ```
 
  -->
+
+### Follow along at:
+
+
+https://ajbarrows.github.io/abcd-start/
+
+
 
 Load necessary libraries
 
